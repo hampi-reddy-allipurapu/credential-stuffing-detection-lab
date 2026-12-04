@@ -1,0 +1,138 @@
+[
+  {
+    "@timestamp": "2026-12-04T13:58:21.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "failure",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.25"
+    },
+    "user": {
+      "name": "demo-user-1"
+    },
+    "message": "Synthetic failure login event from 192.0.2.25"
+  },
+  {
+    "@timestamp": "2026-12-04T13:58:31.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "failure",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.25"
+    },
+    "user": {
+      "name": "demo-user-2"
+    },
+    "message": "Synthetic failure login event from 192.0.2.25"
+  },
+  {
+    "@timestamp": "2026-12-04T13:58:41.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "failure",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.25"
+    },
+    "user": {
+      "name": "demo-user-3"
+    },
+    "message": "Synthetic failure login event from 192.0.2.25"
+  },
+  {
+    "@timestamp": "2026-12-04T13:58:51.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "failure",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.25"
+    },
+    "user": {
+      "name": "demo-user-4"
+    },
+    "message": "Synthetic failure login event from 192.0.2.25"
+  },
+  {
+    "@timestamp": "2026-12-04T13:59:01.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "failure",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.25"
+    },
+    "user": {
+      "name": "demo-user-5"
+    },
+    "message": "Synthetic failure login event from 192.0.2.25"
+  },
+  {
+    "@timestamp": "2026-12-04T13:59:11.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "failure",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.25"
+    },
+    "user": {
+      "name": "demo-user-6"
+    },
+    "message": "Synthetic failure login event from 192.0.2.25"
+  },
+  {
+    "@timestamp": "2026-12-04T13:59:16.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "success",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.50"
+    },
+    "user": {
+      "name": "demo-user-a"
+    },
+    "message": "Synthetic success login event from 192.0.2.50"
+  },
+  {
+    "@timestamp": "2026-12-04T13:59:31.802126Z",
+    "event": {
+      "category": [
+        "authentication"
+      ],
+      "outcome": "success",
+      "action": "user_login"
+    },
+    "source": {
+      "ip": "192.0.2.60"
+    },
+    "user": {
+      "name": "demo-user-b"
+    },
+    "message": "Synthetic success login event from 192.0.2.60"
+  }
+]
